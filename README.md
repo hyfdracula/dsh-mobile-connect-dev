@@ -1,5 +1,11 @@
-# dsh-mobile-connect (v3.2.0)
+# dsh-mobile-connect-dev (v3.2.0)
 
+> 开发同步子仓（Dev Channel）：与 `hyfdracula/dsh-mobile-dev` 同步递增第三位小版本号（如 `3.2.1`、`3.2.2`），供抢先体验开发版网关；正式中/大版本（如 `3.2.0`、`3.3.0`）同步发布至主仓 `hyfdracula/dsh-mobile-connect` 与 npm `dsh-mobile-connect`。
+>
+> 安装开发版网关插件：
+> ```bash
+> dsh plugin --profile desktop add github:hyfdracula/dsh-mobile-connect-dev
+> ```
 Phone gateway plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) and multi-agent CLIs (Antigravity `agy acp`, Claude Code, Codex, OpenCode).
 It starts its own HTTP/SSE + Noise_IK E2EE listener and exposes the session list, messaging, models, task steps, live context usage breakdown, workspace files and
 the pairing handshake, so a self-hosted phone app can drive desktop agents from another device.
