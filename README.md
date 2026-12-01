@@ -1,4 +1,4 @@
-# dsh-mobile-connect-dev (v3.2.14)
+# dsh-mobile-connect-dev (v3.2.15)
 
 > 开发同步子仓（Dev Channel）：与 `hyfdracula/dsh-mobile-dev` 同步递增第三位小版本号（如 `3.2.1`、`3.2.2`），供抢先体验开发版网关；正式中/大版本（如 `3.2.0`、`3.3.0`）同步发布至主仓 `hyfdracula/dsh-mobile-connect` 与 npm `dsh-mobile-connect`。
 >
