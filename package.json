@@ -1,6 +1,6 @@
 {
     "name":  "dsh-mobile-connect",
-    "version": "3.4.5",
+    "version": "3.4.6",
     "description":  "Phone gateway for DeepSeek Harness \u0026 multi-agent CLIs (DSH / Antigravity / Claude Code / Codex / OpenCode): HTTP/SSE + Noise_IK E2EE API and QR pairing.",
     "type":  "module",
     "engines":  {
@@ -22,7 +22,8 @@
                 "client":  {
                                "inject":  [
                                               "@deepseek-ai/dsh-client-locale",
-                                              "@deepseek-ai/dsh-client-ui-settings"
+                                              "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots"
                                           ],
                                "platform":  "web"
                            }
